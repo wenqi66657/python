@@ -1,0 +1,112 @@
+/* 設置全域字體、背景和顏色變量 */
+:root {
+    --primary-color: #FFD43B; /* 活潑的黃色 */
+    --secondary-color: #36C38A; /* 清新的綠色 */
+    --text-color: #333333;
+    --background-color: #f0f8ff; /* 柔和的天藍色背景 */
+    --card-bg: #ffffff;
+}
+
+body {
+    font-family: 'Poppins', 'Noto Sans TC', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    background-color: var(--primary-color);
+    text-align: center;
+    padding: 40px 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+    color: white;
+    text-shadow: 2px 2px 0 #e6c02d;
+}
+
+header p {
+    margin: 5px 0 0;
+    font-size: 1.1em;
+}
+
+.lesson-card {
+    background-color: var(--card-bg);
+    margin: 20px 0;
+    padding: 30px;
+    border-radius: 15px; /* 圓角設計 */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+}
+
+.lesson-card:hover {
+    transform: translateY(-5px);
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 50px; /* 藥丸形狀按鈕 */
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #e6c02d;
+}
+
+.btn-secondary {
+    background-color: var(--secondary-color);
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #2da175;
+}
+
+.python-guide {
+    display: flex;
+    align-items: center;
+    background-color: #ffe599; /* 淺黃色氣泡 */
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 30px;
+}
+
+.guide-text {
+    flex: 2;
+}
+
+.guide-image {
+    flex: 1;
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+}
+
+footer {
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    border-top: 1px solid #ddd;
+    font-size: 0.9em;
+    color: #777;
+}
